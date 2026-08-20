@@ -1,0 +1,11 @@
+# dsh-maf bundle patch layer.
+# Add `dsh-maf` to a profile's bundles, or use a local overlay:
+#   pnpm dsh web --patch ./dsh-maf/cordis.patch.yml
+
+- insert:
+    - id: maf
+      name: './src/index.js'
+      # config:
+      #   pythonCmd: python
+      #   enginePath: scripts/maf.py
+      #   timeoutMs: 180000
